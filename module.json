@@ -1,8 +1,8 @@
 {
   "id": "trg-prime-codex",
   "title": "TRG Prime Codex",
-  "description": "GM creature construction and deterministic Development Point ledgers for TRG Prime. 0.3.3: Life Drain works with any natural attack; a published creature above level 20 can be opened at its own level. 0.3.2: Wail of the Departed valued (+9, from the approved Ghost template total). 0.3.1: an unchanged apply keeps a printed NPC caster class and a conditional Regeneration; template component values on published creatures (202 complete ledgers). 0.3.0: published Fiends & Fables creatures are valued with the 33 values approved on 28 Nov 2026 (casting read from the creature, class spells at repertoire rates, printed statistics, natural DR and typed defences); 0.2.2: an ability a creature’s own type grants is priced by the type ledger. 0.2.1: Graham’s rulings of 18 Nov 2026 (Tiny and Diminutive reach 0, as in core; Ooze type immune to disease and precision). 0.2.0: start a builder variant from any published Fiends & Fables creature (the compendium creature is never changed); provisional ledgers for imported creatures.",
-  "version": "0.3.3",
+  "description": "GM creature construction and deterministic Development Point ledgers for TRG Prime. 0.3.5: every published Fiends & Fables creature has a complete ledger (the audit’s estimates approved as values); a class caster is a creature with a repertoire or class-cast spells, not merely a Caster Level. 0.3.4: an apply writes only the fields that changed and keeps a published creature’s Speeds in their stored form. 0.3.3: Life Drain works with any natural attack; a published creature above level 20 can be opened at its own level. 0.3.2: Wail of the Departed valued (+9, from the approved Ghost template total). 0.3.1: an unchanged apply keeps a printed NPC caster class and a conditional Regeneration; template component values on published creatures (202 complete ledgers). 0.3.0: published Fiends & Fables creatures are valued with the 33 values approved on 28 Nov 2026 (casting read from the creature, class spells at repertoire rates, printed statistics, natural DR and typed defences); 0.2.2: an ability a creature’s own type grants is priced by the type ledger. 0.2.1: Graham’s rulings of 18 Nov 2026 (Tiny and Diminutive reach 0, as in core; Ooze type immune to disease and precision). 0.2.0: start a builder variant from any published Fiends & Fables creature (the compendium creature is never changed); provisional ledgers for imported creatures.",
+  "version": "0.3.5",
   "authors": [
     {
       "name": "Traris Games"
@@ -70,5 +70,5 @@
   ],
   "url": "https://github.com/snowtroll75-debug/trg-prime-codex",
   "manifest": "https://raw.githubusercontent.com/snowtroll75-debug/trg-prime-codex/main/module.json",
-  "download": "https://github.com/snowtroll75-debug/trg-prime-codex/releases/download/v0.3.3/trg-prime-codex.zip"
+  "download": "https://github.com/snowtroll75-debug/trg-prime-codex/releases/download/v0.3.5/trg-prime-codex.zip"
 }

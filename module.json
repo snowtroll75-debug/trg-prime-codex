@@ -2,7 +2,7 @@
   "id": "trg-prime-codex",
   "title": "TRG Prime Codex",
   "description": "GM creature construction, design tools and deterministic Development Point ledgers for TRG Prime, following TRG Prime Codex 3.16. 0.20.0: the compendia hold only the module's own entries. 0.5.0: a Race, Heritage and Background tab values any race, heritage and background (core or module) against the 29, 11 and 40 DP targets, with Gamesmaster valuations kept per world. 0.4.1: live-tested on TRG Prime 3.721.91; 23 published creatures take the Codex figure under Fiends & Fables Prime 0.50.4's feat categories. 0.4.0: citations and the Rules Reference follow Codex 3.16 by chapter; the Commoner and Professional NPC classes are added (Chapter 9), with the Gamesmaster's Class Skill, saving throw and Specialist Skill choices made in the builder; no Development Point value changes. See CHANGELOG.md for earlier versions.",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "authors": [
     {
       "name": "Traris Games"
@@ -56,5 +56,5 @@
   ],
   "url": "https://github.com/snowtroll75-debug/trg-prime-codex",
   "manifest": "https://raw.githubusercontent.com/snowtroll75-debug/trg-prime-codex/main/module.json",
-  "download": "https://github.com/snowtroll75-debug/trg-prime-codex/releases/download/v0.21.0/trg-prime-codex.zip"
+  "download": "https://github.com/snowtroll75-debug/trg-prime-codex/releases/download/v0.21.1/trg-prime-codex.zip"
 }

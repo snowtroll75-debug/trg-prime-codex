@@ -70,8 +70,9 @@ jobs:
               if not re.fullmatch(r"\d+\.\d+\.\d+",version):
                   raise SystemExit("Module version must be X.Y.Z")
               packs=manifest.get("packs",[])
-              if len(packs) != 4:
-                  raise SystemExit(f"Expected four compendium packs; found {len(packs)}")
+              # 0.20.0 reduced the module's four packs to two. Every pack the manifest names must be in the ZIP (checked below).
+              if not packs:
+                  raise SystemExit("Expected at least one compendium pack; found none")
               for pack in packs:
                   path=pack["path"].rstrip("/")+"/"
                   if not any(n.startswith(path) for n in names):
